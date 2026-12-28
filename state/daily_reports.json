@@ -1,16 +1,5 @@
 [
   {
-    "date": "2026-08-28",
-    "timestamp": "2026-08-28T15:05:45.267726Z",
-    "haiku_rejections": [],
-    "sonnet_rejections": [],
-    "pushed_leads": [],
-    "hashtag_source_discovered": 0,
-    "network_source_discovered": 0,
-    "client_following_source_discovered": 0,
-    "profiles_scraped_this_run": 0
-  },
-  {
     "date": "2026-08-29",
     "timestamp": "2026-08-29T09:48:21.571162Z",
     "haiku_rejections": [],
@@ -1311,6 +1300,17 @@
   {
     "date": "2026-12-27",
     "timestamp": "2026-12-27T09:54:20.283952Z",
+    "haiku_rejections": [],
+    "sonnet_rejections": [],
+    "pushed_leads": [],
+    "hashtag_source_discovered": 0,
+    "network_source_discovered": 0,
+    "client_following_source_discovered": 0,
+    "profiles_scraped_this_run": 0
+  },
+  {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T10:57:13.705562Z",
     "haiku_rejections": [],
     "sonnet_rejections": [],
     "pushed_leads": [],
